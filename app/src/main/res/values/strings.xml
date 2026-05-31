@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">ReceiverDemo</string>
+    <string name="app_subtitle">BroadcastReceiver Lab</string>
+
+    <!-- Statut -->
+    <string name="label_receiver_airplane">RECEIVER MODE AVION</string>
+    <string name="status_active">Actif</string>
+    <string name="status_inactive">Inactif</string>
+    <string name="hint_tap_to_activate">Appuyez pour activer la surveillance</string>
+
+    <!-- Boutons -->
+    <string name="section_actions">Actions</string>
+    <string name="btn_activate_receiver">Activer Receiver Avion</string>
+    <string name="btn_deactivate_receiver">Désactiver Receiver Avion</string>
+    <string name="btn_send_custom">Envoyer Custom Broadcast</string>
+
+    <!-- Toasts Mode Avion -->
+    <string name="airplane_on">✈️ Mode Avion ACTIVÉ — Connexions coupées</string>
+    <string name="airplane_off">📶 Mode Avion DÉSACTIVÉ — Connexions rétablies</string>
+
+    <!-- Boot -->
+    <string name="boot_message">📱 Lab17 démarré le %1$s</string>
+
+    <!-- Custom Broadcast -->
+    <string name="custom_broadcast_msg">Bonjour depuis le custom broadcast !</string>
+    <string name="custom_broadcast_sent">📨 Custom Broadcast envoyé !</string>
+    <string name="custom_received">✅ Custom reçu : %1$s</string>
+
+    <!-- Journal -->
+    <string name="section_log">Journal des événements</string>
+    <string name="label_events_received">Événements reçus</string>
+    <string name="log_waiting">En attente d’événements&#8230;</string>
+    <string name="log_registered">Receiver enregistré — écoute MODE AVION</string>
+    <string name="log_unregistered">Receiver désenregistré</string>
+    <string name="log_custom_sent">Custom broadcast envoyé → CustomEventReceiver</string>
+    <string name="event_count_single">%1$d événement</string>
+    <string name="event_count_plural">%1$d événements</string>
+</resources>
